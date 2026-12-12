@@ -252,33 +252,34 @@ export const translations: Record<Language, TranslationContent> = {
       resumeEnAria: 'Download Resume in English (PDF)',
       resumeEsAria: 'Download Resume in Spanish (PDF)',
     },
-    about: {
-      heading: 'About Me',
-      factsAria: 'Profile summary',
-      paragraphs: [
-        'I started my career in Bogotá designing physical products (B.S. in Industrial Design, Universidad de los Andes) before spending over eight years building and running high-traffic web platforms, e-commerce portals, and Smart TV apps for major Colombian media and entertainment companies like Cine Colombia and RCN TV.',
-        'After moving to Toronto and completing postgraduate programs in Web Development (Humber College) and Cyber Security Operations (York University), I pivoted my engineering background toward defensive security—building Splunk SIEM detections, hardening Active Directory environments, securing HL7 FHIR healthcare APIs, and studying AWS Cloud Security.',
-        'Having built applications from the ground up, I understand how systems break and how attackers exploit misconfigurations. I am currently open to Cybersecurity Analyst, SOC, Detection Engineering, and Cloud Security roles in both Canada (Toronto / Hybrid / Remote) and Colombia (Bogotá / Remote).',
-      ],
-      facts: [
-        {
-          label: 'Base & Availability',
-          value: 'Toronto, Canada • Bogotá, Colombia (Hybrid / Remote)',
-        },
-        {
-          label: 'Target Roles',
-          value: 'Cybersecurity Analyst, SOC, Detection Engineering, Cloud Security',
-        },
-        {
-          label: 'Background',
-          value: '8+ years web & Smart TV engineering + Industrial Design foundation',
-        },
-        {
-          label: 'Languages',
-          value: 'English (Fluent) • Spanish (Native)',
-        },
-      ],
+// ENGLISH (en)
+about: {
+  heading: 'About Me',
+  factsAria: 'Profile summary',
+  paragraphs: [
+    'I earned my degree in Industrial Design at Universidad de los Andes in Bogotá, which shaped how I think about users and systems, though my career quickly became focused on software. For over eight years, I built and maintained high-traffic websites, e-commerce platforms, and Smart TV applications for major Colombian media and entertainment companies like Cine Colombia and RCN TV.',
+    'After moving to Toronto and completing postgraduate programs in Web Development (Humber College) and Cyber Security Operations (York University), I shifted my development background toward defensive and application security—building Splunk SIEM detections, hardening Active Directory environments, securing HL7 FHIR healthcare APIs, and studying AWS Cloud Security.',
+    'Having spent years building production applications from the ground up, I understand how code breaks and how attackers exploit misconfigurations. Today, I focus on Application Security, Cloud Security, and Cybersecurity Analysis—roles where my development background adds immediate value across teams in Canada and Colombia.',
+  ],
+  facts: [
+    {
+      label: 'Base & Availability',
+      value: 'Toronto, Canada • Bogotá, Colombia (Hybrid / Remote)',
     },
+    {
+      label: 'Target Roles',
+      value: 'Application Security, Cloud Security, Cybersecurity Analyst, Secure Full-Stack Dev',
+    },
+    {
+      label: 'Background',
+      value: '8+ years web & app development + Industrial Design degree',
+    },
+    {
+      label: 'Languages',
+      value: 'English (Fluent) • Spanish (Native)',
+    },
+  ],
+},
     console: {
       windowTitle: 'Splunk Enterprise • Search & Reporting',
       searchScope: 'index=main • DC01 / WKSTN01',
@@ -796,13 +797,13 @@ export const translations: Record<Language, TranslationContent> = {
       resumeEnAria: 'Descargar currículum en inglés (PDF)',
       resumeEsAria: 'Descargar currículum en español (PDF)',
     },
-    about: {
-      heading: 'Sobre mí',
+about: {
+      heading: 'Sobre Mí',
       factsAria: 'Resumen del perfil',
       paragraphs: [
-        'Comencé mi carrera en Bogotá diseñando productos físicos (Diseño Industrial, Universidad de los Andes) antes de dedicar más de ocho años a desarrollar y operar plataformas web de alto tráfico, portales de comercio electrónico y aplicaciones para Smart TV en empresas líderes de medios y entretenimiento en Colombia como Cine Colombia y RCN TV.',
-        'Tras mudarme a Toronto y completar posgrados en Desarrollo Web (Humber College) y Operaciones de Ciberseguridad (York University), orienté mi experiencia en ingeniería hacia la seguridad defensiva: diseño de reglas de detección en Splunk SIEM, endurecimiento de Active Directory, seguridad en APIs de salud HL7 FHIR y seguridad en la nube con AWS.',
-        'Haber construido aplicaciones desde cero me permite entender cómo fallan los sistemas y cómo se explotan las malas configuraciones. Actualmente busco oportunidades como Analista de Ciberseguridad, SOC, Ingeniería de Detección o Seguridad Cloud tanto en Canadá (Toronto / Híbrido / Remoto) como en Colombia (Bogotá / Remoto).',
+        'Estudié Diseño Industrial en la Universidad de los Andes en Bogotá, una base que marcó mi forma de entender a los usuarios y los sistemas, aunque mi carrera profesional se desarrolló por completo en el software. Durante más de ocho años desarrollé y operé sitios web de alto tráfico, plataformas de comercio electrónico y aplicaciones para Smart TV en empresas líderes de medios y entretenimiento en Colombia como Cine Colombia y RCN TV.',
+        'Tras mudarme a Toronto y completar posgrados en Desarrollo Web (Humber College) y Operaciones de Ciberseguridad (York University), orienté mi experiencia en desarrollo hacia la seguridad defensiva y de aplicaciones: creación de detecciones en Splunk SIEM, endurecimiento de Active Directory, seguridad en APIs de salud HL7 FHIR y seguridad en la nube con AWS.',
+        'Haber construido aplicaciones en producción desde cero me permite entender cómo falla el código y cómo se explotan las malas configuraciones. Hoy me enfoco en Seguridad de Aplicaciones (AppSec), Seguridad Cloud y Análisis de Ciberseguridad, roles donde mi trayectoria como desarrollador aporta valor desde el primer día en equipos de Canadá y Colombia.',
       ],
       facts: [
         {
@@ -811,15 +812,15 @@ export const translations: Record<Language, TranslationContent> = {
         },
         {
           label: 'Roles Objetivo',
-          value: 'Analista de Ciberseguridad, SOC, Detección SIEM, Seguridad Cloud',
+          value: 'Seguridad de Aplicaciones (AppSec), Seguridad Cloud, Analista de Ciberseguridad',
         },
         {
           label: 'Trayectoria',
-          value: '+8 años en web y Smart TV + base en Diseño Industrial',
+          value: '8+ años en desarrollo web y apps + Diseño Industrial',
         },
         {
           label: 'Idiomas',
-          value: 'Español (Nativo) • Inglés (Fluido)',
+          value: 'Inglés (Fluido) • Español (Nativo)',
         },
       ],
     },
