@@ -1,0 +1,136 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-canvas: #090D16;
+  --color-surface: #111827;
+  --color-surface-hover: #162032;
+  --color-terminal: #060911;
+  --color-hairline: #1F2937;
+  --color-hairline-strong: #2C394E;
+  --color-signal: #10B981;
+  --color-telemetry: #38BDF8;
+  --color-ink: #F9FAFB;
+  --color-ink-secondary: #D1D5DB;
+  --color-ink-muted: #9CA3AF;
+}
+
+:root {
+  color-scheme: dark;
+  --text-heading: clamp(1.65rem, 2.6vw, 2.25rem);
+  --text-body: 1rem;
+  --text-sm: 0.875rem;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+  background-color: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: rgba(16, 185, 129, 0.18);
+}
+
+@media (pointer: fine) {
+  html {
+    overscroll-behavior: none;
+  }
+}
+
+body {
+  background-color: var(--color-canvas);
+  color: var(--color-ink);
+  overflow-x: hidden;
+  font-size: var(--text-body);
+  line-height: 1.6;
+}
+
+a,
+button,
+[role="tab"] {
+  touch-action: manipulation;
+}
+
+/* Precision architectural grid bleeding to y = 0 behind the hero */
+.hero-telemetry-grid {
+  background-image:
+    radial-gradient(ellipse 75% 48% at 50% -6%, rgba(16, 185, 129, 0.11), transparent 68%),
+    radial-gradient(ellipse 46% 36% at 86% 6%, rgba(56, 189, 248, 0.08), transparent 64%),
+    linear-gradient(to right, rgba(31, 41, 55, 0.42) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(31, 41, 55, 0.42) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 64px 64px, 64px 64px;
+  background-position: top center, top right, top center, top center;
+}
+
+.section-heading {
+  font-size: var(--text-heading);
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  font-weight: 700;
+  color: var(--color-ink);
+  text-wrap: balance;
+}
+
+.body-copy {
+  font-size: var(--text-body);
+  line-height: 1.65;
+  color: var(--color-ink-secondary);
+  text-wrap: pretty;
+}
+
+.meta-text {
+  font-size: var(--text-sm);
+  line-height: 1.5;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Explicit property transitions for interactive surfaces */
+.interactive-surface {
+  transition-property: background-color, border-color, color, transform, opacity;
+  transition-duration: 180ms;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Crisp custom scrollbars for code wells */
+.code-scroll::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+
+.code-scroll::-webkit-scrollbar-track {
+  background: #060911;
+}
+
+.code-scroll::-webkit-scrollbar-thumb {
+  background: #1F2937;
+  border-radius: 3px;
+}
+
+.code-scroll::-webkit-scrollbar-thumb:hover {
+  background: #374151;
+}
+
+/* Accessible focus outlines */
+:focus-visible {
+  outline: 2px solid #10B981;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

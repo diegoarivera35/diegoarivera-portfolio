@@ -1,0 +1,84 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >> endobj
+4 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >> endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >> endobj
+6 0 obj << /Length 4316 >> stream
+0.05 0.08 0.14 rg
+BT /F2 17 Tf 46 755 Td (DIEGO ALEXANDER RIVERA ACOSTA) Tj ET
+0.15 0.19 0.25 rg
+BT /F1 9 Tf 46 734 Td (Analista SOC  \225  Ingenier\355a de Detecci\363n  \225  Seguridad en la Nube AWS) Tj ET
+0.15 0.19 0.25 rg
+BT /F1 8 Tf 46 721 Td (Toronto, Canad\341 \225 Bogot\341, Colombia  |  diegoarivera35@gmail.com  |  +1 \(437\) 553-4536  |  github.com/diegoarivera35) Tj ET
+0.82 0.85 0.89 RG 0.6 w 46 713 m 566 713 l S
+0.06 0.45 0.34 rg
+BT /F2 10 Tf 46 700 Td (PERFIL PROFESIONAL) Tj ET
+0.15 0.19 0.25 rg
+BT /F1 8 Tf 46 686 Td (Dise\361ador Industrial e ingeniero web y Smart TV con +8 a\361os de experiencia \(Cine Colombia, RCN TV\) orientado a Ciberseguridad.) Tj ET
+0.15 0.19 0.25 rg
+BT /F1 8 Tf 46 674 Td (Enfocado en detecci\363n Splunk SIEM, endurecimiento de Active Directory, seguridad en APIs HL7 FHIR y Seguridad Cloud AWS.) Tj ET
+0.15 0.19 0.25 rg
+BT /F1 8 Tf 46 662 Td (Disponible para roles de Analista de Ciberseguridad, SOC, Detecci\363n SIEM y Seguridad Cloud en Canad\341 y Colombia.) Tj ET
+0.06 0.45 0.34 rg
+BT /F2 10 Tf 46 644 Td (CERTIFICACIONES) Tj ET
+0.15 0.19 0.25 rg
+BT /F1 8 Tf 46 630 Td (\225 CompTIA CySA+ \(CS0-003\) - Obtenida Sept 2026  |  credly.com/badges/26ed0d31-6f2b-46c8-b7e1-58da35de5eb2) Tj ET
+0.15 0.19 0.25 rg
+BT /F1 8 Tf 46 618 Td (\225 CompTIA Security+ \(SY0-701\) - Obtenida Julio 2026  |  credly.com/badges/d4e23016-29ac-43eb-b3d1-068c36ed6655) Tj ET
+0.15 0.19 0.25 rg
+BT /F1 8 Tf 46 606 Td (\225 Ruta AWS Cloud Security - En Progreso \(2026-2027\)) Tj ET
+0.06 0.45 0.34 rg
+BT /F2 10 Tf 46 588 Td (PROYECTO PRINCIPAL DE DETECCI\323N) Tj ET
+0.15 0.19 0.25 rg
+BT /F2 9 Tf 46 574 Td (Laboratorio Active Directory y Splunk SIEM \(github.com/diegoarivera35/ad-splunk-detection-lab\)) Tj ET
+0.15 0.19 0.25 rg
+BT /F1 8 Tf 46 561 Td (\225 Arquitectura con DC01 \(Server 2022\), WKSTN01 \(Win 11\), Kali Linux y Splunk Enterprise \(index=main\) con +20,000 eventos.) Tj ET
+0.15 0.19 0.25 rg
+BT /F1 8 Tf 46 549 Td (\225 Correcci\363n de EventCode=4625 con auditpol; 3 reportes SPL mapeados a MITRE ATT&CK \(T1558.003, T1110.003, T1059.001\).) Tj ET
+0.06 0.45 0.34 rg
+BT /F2 10 Tf 46 531 Td (EXPERIENCIA) Tj ET
+0.15 0.19 0.25 rg
+BT /F2 9 Tf 46 517 Td (Analista de Servicios Financieros  |  Tata Consultancy Services, Toronto, Canad\341  \(Abr 2026 - Presente\)) Tj ET
+0.15 0.19 0.25 rg
+BT /F1 8 Tf 46 504 Td (\225 Operaciones empresariales de identidad y control de accesos en Active Directory, Citrix, Zscaler e Ivanti.) Tj ET
+0.15 0.19 0.25 rg
+BT /F2 9 Tf 46 492 Td (Pasante de Ciberseguridad y Desarrollo Web  |  Virtual POCT, Toronto, Canad\341  \(Jul - Dic 2025\)) Tj ET
+0.15 0.19 0.25 rg
+BT /F1 8 Tf 46 479 Td (\225 Integraci\363n cl\355nica HL7 FHIR, endpoints Python FastAPI, PostgreSQL y validaci\363n de seguridad de APIs.) Tj ET
+0.15 0.19 0.25 rg
+BT /F2 9 Tf 46 467 Td (Desarrollador Web, Dise\361ador y Especialista UX  |  RCN TV, Bogot\341, Colombia  \(Jul 2021 - Dic 2022\)) Tj ET
+0.15 0.19 0.25 rg
+BT /F1 8 Tf 46 454 Td (\225 Lider\351 desarrollo web y UX en app Smart TV Canal RCN y SEO de RCN Noticias; plataforma Ventas Internacionales y RCN Market \(VTEX\).) Tj ET
+0.15 0.19 0.25 rg
+BT /F2 9 Tf 46 442 Td (Desarrollador Web y Coordinador de Marketing Digital  |  Cine Colombia, Bogot\341, Colombia  \(Sep 2015 - Sep 2020\)) Tj ET
+0.15 0.19 0.25 rg
+BT /F1 8 Tf 46 429 Td (\225 Administr\351 el CMS y operaci\363n web de Primera Fila, m\351tricas de ventas y coordinaci\363n de equipos y proveedores.) Tj ET
+0.06 0.45 0.34 rg
+BT /F2 10 Tf 46 411 Td (PROYECTOS DESTACADOS) Tj ET
+0.15 0.19 0.25 rg
+BT /F1 8 Tf 46 397 Td (\225 Roma V GastroPed: PWA biling\374e ES/EN de gastroenterolog\355a pedi\341trica \(React, Vite, Tailwind CSS, Vercel\).) Tj ET
+0.15 0.19 0.25 rg
+BT /F1 8 Tf 46 385 Td (\225 Plataforma MANA POCT: Interoperabilidad HL7 FHIR, backend FastAPI, PostgreSQL y pruebas de seguridad API.) Tj ET
+0.06 0.45 0.34 rg
+BT /F2 10 Tf 46 367 Td (EDUCACI\323N) Tj ET
+0.15 0.19 0.25 rg
+BT /F1 8 Tf 46 353 Td (\225 Operaciones de Ciberseguridad \(Posgrado\) - York University, Toronto \(2025\)) Tj ET
+0.15 0.19 0.25 rg
+BT /F1 8 Tf 46 341 Td (\225 Desarrollo Web \(Posgrado\) - Humber College, Toronto \(2024\)) Tj ET
+0.15 0.19 0.25 rg
+BT /F1 8 Tf 46 329 Td (\225 Pregrado en Dise\361o Industrial - Universidad de los Andes, Bogot\341 \(2004-2009\)) Tj ET
+endstream endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000348 00000 n 
+0000000450 00000 n 
+trailer << /Size 7 /Root 1 0 R >>
+startxref
+4818
+%%EOF
