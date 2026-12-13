@@ -41,6 +41,9 @@ export interface ArchiveProject {
   title: string;
   description: string;
   stack: string;
+  source: string;
+  url: string;
+  linkLabel: string;
 }
 
 export interface TechStackColumn {
@@ -540,7 +543,7 @@ about: {
           'Selected full-stack, broadcast Smart TV, and e-commerce builds completed prior to transitioning into defensive security.',
         toggleExpand: 'Show archive',
         toggleCollapse: 'Hide archive',
-        countLabel: '7 builds',
+        countLabel: '8 builds',
         items: [
           {
             id: 'primera-fila',
@@ -548,13 +551,19 @@ about: {
             description:
               'Cine Colombia ticketing portal UX and front-end engineering integrated with AudienceView CMS.',
             stack: 'HTML · CSS · JS · AudienceView CMS',
+            source: 'Behance',
+            url: 'https://www.behance.net/gallery/172896245/Primera-Fila-Cine-Colombia',
+            linkLabel: 'Behance Case Study',
           },
           {
             id: 'rcn-smart-tv',
             title: 'Canal RCN Smart TV App',
             description:
-              'Broadcast Smart TV application built with a React frontend and Node.js backend.',
+              'Broadcast Smart TV application and digital platform UX built with React and Node.js.',
             stack: 'React · Node.js',
+            source: 'Behance',
+            url: 'https://www.behance.net/gallery/172957505/Ventas-internacionales-RCN',
+            linkLabel: 'Behance Case Study',
           },
           {
             id: 'performance-parts',
@@ -562,13 +571,19 @@ about: {
             description:
               'Figma prototype and responsive web MVP for an automotive e-commerce catalog.',
             stack: 'HTML · CSS · JS · Figma',
+            source: 'Figma',
+            url: 'https://www.figma.com/proto/ByHZagYFUdJaYm35iBqQJD/Website-Re-design-PPC.?node-id=408-237&starting-point-node-id=177%3A697&scaling=scale-down',
+            linkLabel: 'Figma Prototype',
           },
           {
             id: 'medical-directory',
-            title: 'Medical Procedures Directory',
+            title: 'Medical Procedures App (MedLinked)',
             description:
               'Cross-border healthcare procedure search platform built with C# and ASP.NET.',
             stack: 'C# · ASP.NET',
+            source: 'GitHub',
+            url: 'https://github.com/diegoarivera35/MedLinked',
+            linkLabel: 'GitHub Repo',
           },
           {
             id: 'holidays-apis',
@@ -576,18 +591,38 @@ about: {
             description:
               'Node.js web app aggregating global holiday calendars and Wikipedia summaries.',
             stack: 'Node.js · REST APIs',
+            source: 'Vercel',
+            url: 'https://holidays-api-kohl.vercel.app',
+            linkLabel: 'Live Demo (Vercel)',
+          },
+          {
+            id: 'morning-routine',
+            title: 'Morning Routine Web App',
+            description:
+              'Interactive daily routine estimator managing client-side state and timing in vanilla JS.',
+            stack: 'HTML · CSS · JS',
+            source: 'Vercel',
+            url: 'https://morning-routine-diego-rivera-a-n015.vercel.app/',
+            linkLabel: 'Live Demo (Vercel)',
+          },
+          {
+            id: 'claw-machine',
+            title: 'CSS/JS Claw Machine',
+            description:
+              'Interactive arcade micro-app exploring DOM state control and CSS keyframe animations.',
+            stack: 'JavaScript · HTML · CSS',
+            source: 'Vercel',
+            url: 'https://claw-machine-beta.vercel.app/',
+            linkLabel: 'Live Demo (Vercel)',
           },
           {
             id: 'vehicle-dataset',
-            title: 'Vehicle Dataset Portal',
+            title: 'Vehicle Dataset Portal ("Paying with PHP")',
             description: 'Data-driven vehicle lookup web app built with PHP and SQL.',
             stack: 'PHP · SQL',
-          },
-          {
-            id: 'morning-claw',
-            title: 'Morning Routine Estimator & CSS/JS Claw Machine',
-            description: 'Interactive DOM state and CSS animation micro-apps.',
-            stack: 'JavaScript · HTML · CSS',
+            source: 'Live Web',
+            url: 'http://phpdatabase.great-site.net/index.php',
+            linkLabel: 'Live Project',
           },
         ],
       },
@@ -1085,7 +1120,7 @@ about: {
           'Selección de desarrollos full-stack, Smart TV y comercio electrónico previos a mi transición hacia seguridad defensiva.',
         toggleExpand: 'Ver archivo',
         toggleCollapse: 'Ocultar archivo',
-        countLabel: '7 proyectos',
+        countLabel: '8 proyectos',
         items: [
           {
             id: 'primera-fila',
@@ -1093,13 +1128,19 @@ about: {
             description:
               'Ingeniería front-end y UX para el portal de boletería de Cine Colombia integrado con AudienceView CMS.',
             stack: 'HTML · CSS · JS · AudienceView CMS',
+            source: 'Behance',
+            url: 'https://www.behance.net/gallery/172896245/Primera-Fila-Cine-Colombia',
+            linkLabel: 'Caso en Behance',
           },
           {
             id: 'rcn-smart-tv',
             title: 'App Smart TV Canal RCN',
             description:
-              'Aplicación de televisión inteligente desarrollada con frontend en React y backend en Node.js.',
+              'Aplicación de televisión inteligente y plataforma digital desarrolladas con React y Node.js.',
             stack: 'React · Node.js',
+            source: 'Behance',
+            url: 'https://www.behance.net/gallery/172957505/Ventas-internacionales-RCN',
+            linkLabel: 'Caso en Behance',
           },
           {
             id: 'performance-parts',
@@ -1107,13 +1148,19 @@ about: {
             description:
               'Prototipo en Figma y MVP web responsivo para catálogo automotriz de comercio electrónico.',
             stack: 'HTML · CSS · JS · Figma',
+            source: 'Figma',
+            url: 'https://www.figma.com/proto/ByHZagYFUdJaYm35iBqQJD/Website-Re-design-PPC.?node-id=408-237&starting-point-node-id=177%3A697&scaling=scale-down',
+            linkLabel: 'Prototipo Figma',
           },
           {
             id: 'medical-directory',
-            title: 'Directorio de Procedimientos Médicos',
+            title: 'App de Procedimientos Médicos (MedLinked)',
             description:
               'Plataforma transfronteriza de búsqueda de procedimientos de salud construida con C# y ASP.NET.',
             stack: 'C# · ASP.NET',
+            source: 'GitHub',
+            url: 'https://github.com/diegoarivera35/MedLinked',
+            linkLabel: 'Repositorio GitHub',
           },
           {
             id: 'holidays-apis',
@@ -1121,18 +1168,38 @@ about: {
             description:
               'Aplicación web en Node.js que integra calendarios globales de festivos y resúmenes de Wikipedia.',
             stack: 'Node.js · APIs REST',
+            source: 'Vercel',
+            url: 'https://holidays-api-kohl.vercel.app',
+            linkLabel: 'Demo en Vivo (Vercel)',
+          },
+          {
+            id: 'morning-routine',
+            title: 'App Web de Rutina Matutina',
+            description:
+              'Estimador interactivo de rutina diaria con manejo de estado y tiempos en JavaScript puro.',
+            stack: 'HTML · CSS · JS',
+            source: 'Vercel',
+            url: 'https://morning-routine-diego-rivera-a-n015.vercel.app/',
+            linkLabel: 'Demo en Vivo (Vercel)',
+          },
+          {
+            id: 'claw-machine',
+            title: 'Máquina de Garra CSS/JS',
+            description:
+              'Microaplicación interactiva de control del DOM y animaciones con keyframes en CSS.',
+            stack: 'JavaScript · HTML · CSS',
+            source: 'Vercel',
+            url: 'https://claw-machine-beta.vercel.app/',
+            linkLabel: 'Demo en Vivo (Vercel)',
           },
           {
             id: 'vehicle-dataset',
-            title: 'Portal de Dataset de Vehículos',
+            title: 'Portal de Dataset de Vehículos ("Paying with PHP")',
             description: 'Aplicación web de consulta vehicular orientada a datos en PHP y SQL.',
             stack: 'PHP · SQL',
-          },
-          {
-            id: 'morning-claw',
-            title: 'Estimador de Rutina Matutina y Máquina de Garra CSS/JS',
-            description: 'Microaplicaciones interactivas de estado del DOM y animación en CSS.',
-            stack: 'JavaScript · HTML · CSS',
+            source: 'Web',
+            url: 'http://phpdatabase.great-site.net/index.php',
+            linkLabel: 'Ver Proyecto',
           },
         ],
       },

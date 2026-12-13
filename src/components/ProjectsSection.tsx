@@ -3,6 +3,7 @@ import {
   Activity,
   Archive,
   ChevronDown,
+  ExternalLink,
   Lock,
   ShieldCheck,
   Stethoscope,
@@ -157,21 +158,44 @@ export function ProjectsSection() {
             >
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
                 {t.projects.archive.items.map((item) => (
-                  <div
+                  <article
                     key={item.id}
-                    className="flex flex-col rounded-md border border-[#1F2937]/85 bg-[#0D1422]/90 p-4 hover:border-[#2C394E] interactive-surface min-w-0"
+                    className="flex flex-col rounded-md border border-[#1F2937] bg-[#111827] p-4 hover:border-[#2C394E] interactive-surface min-w-0"
                   >
-                    <div className="meta-text font-semibold text-[#E5E7EB] leading-snug">
-                      {item.title}
+                    <div className="flex items-center justify-between gap-2 mb-2">
+                      <span
+                        translate="no"
+                        className="font-mono text-[0.75rem] leading-none font-medium text-[#9CA3AF] rounded border border-[#1F2937] bg-[#0B111E] px-2 py-1"
+                      >
+                        {item.source}
+                      </span>
                     </div>
+
+                    <h3 className="meta-text font-semibold text-[#E5E7EB] leading-snug">
+                      {item.title}
+                    </h3>
                     <p className="mt-1.5 flex-1 meta-text text-[#9CA3AF]">{item.description}</p>
+
                     <div
                       translate="no"
-                      className="mt-3 pt-2.5 border-t border-[#1F2937]/80 font-mono meta-text text-[#9CA3AF] break-words"
+                      className="mt-3 pt-2.5 border-t border-[#1F2937] font-mono meta-text text-[#9CA3AF] break-words"
                     >
                       {item.stack}
                     </div>
-                  </div>
+
+                    <div className="mt-2.5 pt-2.5 border-t border-[#1F2937]/75">
+                      <a
+                        href={item.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`${item.linkLabel}: ${item.title}`}
+                        className="inline-flex items-center gap-1.5 min-h-[32px] font-mono meta-text font-medium text-[#38BDF8] hover:text-[#10B981] interactive-surface"
+                      >
+                        <span>{item.linkLabel}</span>
+                        <ExternalLink className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                      </a>
+                    </div>
+                  </article>
                 ))}
               </div>
             </div>
