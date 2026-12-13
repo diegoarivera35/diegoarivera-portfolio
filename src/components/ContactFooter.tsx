@@ -1,10 +1,18 @@
 import { useState } from 'react';
-import { Check, Copy, FileDown, Github, Mail, MapPin, Phone } from 'lucide-react';
+import {
+  ArrowUpRight,
+  Check,
+  Copy,
+  FileDown,
+  Github,
+  Mail,
+  MapPin,
+  MessageCircle,
+} from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 
 const EMAIL = 'diegoarivera35@gmail.com';
-const PHONE = '+1 (437) 553-4536';
-const PHONE_HREF = 'tel:+14375534536';
+const WHATSAPP_DISPLAY = '+1 (437) 553-4536';
 const GITHUB_URL = 'https://github.com/diegoarivera35';
 
 export function ContactFooter() {
@@ -34,7 +42,7 @@ export function ContactFooter() {
       className="scroll-mt-20 pt-16 pb-[max(3rem,env(safe-area-inset-bottom))] sm:pt-24"
     >
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-[1.15fr_1fr] gap-8 sm:gap-10 lg:gap-12 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-[1.05fr_1.15fr] gap-8 sm:gap-10 lg:gap-12 items-start">
           <div>
             <h2 className="section-heading">{t.contact.heading}</h2>
             <p className="mt-3 body-copy max-w-[54ch]">{t.contact.subtitle}</p>
@@ -64,10 +72,10 @@ export function ContactFooter() {
             </div>
           </div>
 
-          {/* Direct Contact Ledger */}
-          <div className="rounded-lg border border-[#1F2937] bg-[#111827] divide-y divide-[#1F2937]">
-            {/* Location */}
-            <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-1.5 sm:gap-4 px-5 py-4">
+          {/* Direct Contact Ledger — Uniform 4-Row Panel (Zero Nested Cards) */}
+          <div className="rounded-xl border border-[#1F2937] bg-[#0C1220] divide-y divide-[#1F2937]">
+            {/* Row 1: Location */}
+            <div className="px-5 py-4 sm:px-6 sm:py-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
               <div className="flex items-center gap-2.5 text-[#9CA3AF] shrink-0">
                 <MapPin className="h-4 w-4 text-[#10B981] shrink-0" aria-hidden="true" />
                 <span className="meta-text">{t.contact.locationLabel}</span>
@@ -80,8 +88,8 @@ export function ContactFooter() {
               </div>
             </div>
 
-            {/* Email with One-Click Copy */}
-            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 px-5 py-4">
+            {/* Row 2: Email */}
+            <div className="px-5 py-4 sm:px-6 sm:py-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
               <div className="flex items-center gap-2.5 min-w-0">
                 <Mail className="h-4 w-4 text-[#10B981] shrink-0" aria-hidden="true" />
                 <a
@@ -93,17 +101,17 @@ export function ContactFooter() {
                 </a>
               </div>
 
-              <div className="flex items-center">
+              <div className="flex items-center shrink-0">
                 <span className="sr-only" aria-live="polite" role="status">
                   {copiedEmail ? t.contact.copiedEmailAnnouncement : ''}
                 </span>
                 <button
                   type="button"
                   onClick={handleCopyEmail}
-                  className={`inline-flex items-center gap-1.5 min-h-[38px] rounded-md border px-3 py-1.5 font-mono meta-text font-medium interactive-surface cursor-pointer shrink-0 ${
+                  className={`inline-flex items-center gap-1.5 h-9 px-3.5 rounded-md border text-xs font-mono font-medium whitespace-nowrap interactive-surface cursor-pointer ${
                     copiedEmail
                       ? 'border-[#10B981] bg-[#10B981]/15 text-[#34D399]'
-                      : 'border-[#273449] bg-[#0B111E] text-[#D1D5DB] hover:border-[#10B981]/60 hover:text-[#F9FAFB]'
+                      : 'border-[#273449] bg-[#111827] text-[#D1D5DB] hover:border-[#10B981]/60 hover:text-[#F9FAFB]'
                   }`}
                 >
                   {copiedEmail ? (
@@ -121,24 +129,36 @@ export function ContactFooter() {
               </div>
             </div>
 
-            {/* Phone */}
-            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1.5 sm:gap-4 px-5 py-4">
-              <div className="flex items-center gap-2.5 text-[#9CA3AF]">
-                <Phone className="h-4 w-4 text-[#38BDF8] shrink-0" aria-hidden="true" />
-                <span className="meta-text">{t.contact.phoneLabel}</span>
+            {/* Row 3: WhatsApp */}
+            <div className="px-5 py-4 sm:px-6 sm:py-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+              <div className="flex flex-wrap items-center gap-2.5 min-w-0">
+                <MessageCircle className="h-4 w-4 text-[#10B981] shrink-0" aria-hidden="true" />
+                <span
+                  translate="no"
+                  className="font-mono meta-text font-medium text-[#F9FAFB] tabular-nums"
+                >
+                  {WHATSAPP_DISPLAY}
+                </span>
+                <span className="whitespace-nowrap rounded-full border border-[#10B981]/30 bg-[#10B981]/10 px-2.5 py-0.5 text-xs font-mono text-[#10B981]">
+                  {t.contact.whatsappBadge}
+                </span>
               </div>
+
               <a
-                href={PHONE_HREF}
-                translate="no"
-                className="font-mono meta-text font-medium text-[#F9FAFB] hover:text-[#38BDF8] interactive-surface tabular-nums"
+                href={t.contact.whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${t.contact.whatsappCta} (${WHATSAPP_DISPLAY} - ${t.contact.whatsappBadge})`}
+                className="inline-flex items-center self-start sm:self-auto gap-1.5 h-9 px-3.5 rounded-md border border-[#10B981]/40 bg-[#10B981]/10 text-xs font-mono font-medium text-[#10B981] hover:bg-[#10B981]/20 whitespace-nowrap interactive-surface shrink-0"
               >
-                {PHONE}
+                <span>{t.contact.whatsappCta}</span>
+                <ArrowUpRight className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
               </a>
             </div>
 
-            {/* GitHub */}
-            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1.5 sm:gap-4 px-5 py-4">
-              <div className="flex items-center gap-2.5 text-[#9CA3AF]">
+            {/* Row 4: GitHub */}
+            <div className="px-5 py-4 sm:px-6 sm:py-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+              <div className="flex items-center gap-2.5 text-[#9CA3AF] shrink-0">
                 <Github className="h-4 w-4 text-[#38BDF8] shrink-0" aria-hidden="true" />
                 <span className="meta-text">{t.contact.githubLabel}</span>
               </div>

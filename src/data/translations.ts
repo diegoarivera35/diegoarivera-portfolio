@@ -192,7 +192,10 @@ export interface TranslationContent {
     copyEmail: string;
     copiedEmail: string;
     copiedEmailAnnouncement: string;
-    phoneLabel: string;
+    whatsappLabel: string;
+    whatsappBadge: string;
+    whatsappCta: string;
+    whatsappUrl: string;
     githubLabel: string;
     resumeHeading: string;
     resumeEnBtn: string;
@@ -790,12 +793,16 @@ about: {
         'Open to Cybersecurity Analyst, SOC, Detection Engineering, and Cloud Security roles in Canada (Toronto / Hybrid / Remote) and Colombia (Bogotá / Remote).',
       locationLabel: 'Location',
       locationValue: 'Toronto, Canada • Bogotá, Colombia',
-      locationNote: 'Open to roles in both Canada and Colombia',
+      locationNote: 'Open to roles in Canada & Colombia',
       emailLabel: 'Email',
       copyEmail: 'Copy email',
       copiedEmail: 'Copied',
       copiedEmailAnnouncement: 'Email address copied to clipboard',
-      phoneLabel: 'Phone',
+      whatsappLabel: 'WhatsApp',
+      whatsappBadge: 'WhatsApp only',
+      whatsappCta: 'Message on WhatsApp',
+      whatsappUrl:
+        'https://wa.me/14375534536?text=Hi%20Diego%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20connect%20about%20an%20opportunity.',
       githubLabel: 'GitHub',
       resumeHeading: 'Resume Downloads',
       resumeEnBtn: 'Download Resume (EN)',
@@ -1367,12 +1374,16 @@ about: {
         'Disponible para roles de Analista de Ciberseguridad, SOC, Ingeniería de Detección y Seguridad Cloud en Canadá (Toronto / Híbrido / Remoto) y Colombia (Bogotá / Remoto).',
       locationLabel: 'Ubicación',
       locationValue: 'Toronto, Canadá • Bogotá, Colombia',
-      locationNote: 'Disponible para oportunidades en Canadá y Colombia',
+      locationNote: 'Disponible para roles en Canadá y Colombia',
       emailLabel: 'Correo',
       copyEmail: 'Copiar correo',
       copiedEmail: 'Copiado',
       copiedEmailAnnouncement: 'Correo electrónico copiado al portapapeles',
-      phoneLabel: 'Teléfono',
+      whatsappLabel: 'WhatsApp',
+      whatsappBadge: 'Solo WhatsApp',
+      whatsappCta: 'Escribir por WhatsApp',
+      whatsappUrl:
+        'https://wa.me/14375534536?text=Hola%20Diego%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20contactarte%20por%20una%20oportunidad.',
       githubLabel: 'GitHub',
       resumeHeading: 'Descargar Currículum',
       resumeEnBtn: 'Download Resume (EN)',
