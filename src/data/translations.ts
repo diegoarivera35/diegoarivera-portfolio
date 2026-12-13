@@ -97,6 +97,7 @@ export interface TranslationContent {
     resumeEs: string;
     resumeEnAria: string;
     resumeEsAria: string;
+    portraitAlt: string;
   };
   about: {
     heading: string;
@@ -251,6 +252,7 @@ export const translations: Record<Language, TranslationContent> = {
       resumeEs: 'ES',
       resumeEnAria: 'Download Resume in English (PDF)',
       resumeEsAria: 'Download Resume in Spanish (PDF)',
+      portraitAlt: 'Diego Alexander Rivera Acosta',
     },
 // ENGLISH (en)
 about: {
@@ -796,6 +798,7 @@ about: {
       resumeEs: 'ES',
       resumeEnAria: 'Descargar currículum en inglés (PDF)',
       resumeEsAria: 'Descargar currículum en español (PDF)',
+      portraitAlt: 'Retrato de Diego Alexander Rivera Acosta',
     },
 about: {
       heading: 'Sobre Mí',
